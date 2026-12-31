@@ -1,0 +1,4884 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ · %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ · %2$@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@，%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@、%2$@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$@，%2$@"
+          }
+        }
+      }
+    },
+    "%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%lld"
+          }
+        }
+      }
+    },
+    "%lld / %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$lld / %2$lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$lld / %2$lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "%lld 秒" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld second"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld seconds"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld seconds"
+                }
+              }
+            }
+          }
+        },
+        "ja" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld 秒"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld 秒"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld秒"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld秒"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "AI 已連線" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI Online"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI接続済み"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI已連線"
+          }
+        }
+      }
+    },
+    "AI 離線" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI Offline"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AIオフライン"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI離線"
+          }
+        }
+      }
+    },
+    "AI 離線模式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI Offline Mode"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AIオフラインモード"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AI離線模式"
+          }
+        }
+      }
+    },
+    "CD %@s" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "CD %@s"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "CD %@秒"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "冷卻%@秒"
+          }
+        }
+      }
+    },
+    "ECHO" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ECHO"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ECHO"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ECHO"
+          }
+        }
+      }
+    },
+    "Firebase 帳號" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Firebase Account"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Firebaseアカウント"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Firebase帳號"
+          }
+        }
+      }
+    },
+    "HP %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "HP %lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "HP %lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "生命值%lld"
+          }
+        }
+      }
+    },
+    "READY" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "READY"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "READY"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "就緒"
+          }
+        }
+      }
+    },
+    "YOU ARE YOUR OWN ARMY." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "YOU ARE YOUR OWN ARMY."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "己こそ、己の軍勢。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "你就是自己的軍隊。"
+          }
+        }
+      }
+    },
+    "下一輪 %lld / 5" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Next Round %lld / 5"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "次のラウンド %lld / 5"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "下一輪%lld/5"
+          }
+        }
+      }
+    },
+    "五名角色有不同生命值、速度、攻擊與專屬技能；點擊角色即可查看完整資料。" : {
+      "comment" : "A description of the character selection screen, describing the different characters and their attributes.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Each of the five characters has unique health, speed, attack, and skill values. Tap a character to view full details."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5人のキャラクターは、体力、速度、攻撃力、専用スキルが異なります。キャラクターをタップすると詳細を確認できます。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "五名角色具有不同的生命值、速度、攻擊與專屬技能；點擊角色即可查看完整資料。"
+          }
+        }
+      }
+    },
+    "五道裂隙全部關閉" : {
+      "comment" : "The text displayed when the player has completed all five levels.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "All Five Rifts Sealed"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5つの裂け目をすべて封鎖"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "五道裂隙全部關閉"
+          }
+        }
+      }
+    },
+    "五道裂隙等待淨化" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Five Rifts Await Purification"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "5つの裂け目が浄化を待つ"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "五道裂隙等待淨化"
+          }
+        }
+      }
+    },
+    "以 %@ 進入迴圈" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter the Loop as %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@でループへ突入"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "以%@進入迴圈"
+          }
+        }
+      }
+    },
+    "使用左下角圓形搖桿自由移動" : {
+      "comment" : "Description of the control scheme where the user uses a touch joystick for movement.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Move freely with the circular joystick at the lower left"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "左下の円形スティックで自由に移動"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "使用左下角圓形搖桿自由移動"
+          }
+        }
+      }
+    },
+    "使用左下角搖桿或方向鍵移動；角色會自動射擊最近的敵人，清除敵人後從發光出口前往下一區。" : {
+      "comment" : "A description of the movement mechanic in the game.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Move with the joystick in the lower-left corner or the arrow keys. Your character automatically fires at the nearest enemy. Clear the room, then use the glowing exit to continue."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "左下のジョイスティックまたは方向キーで移動します。キャラクターは最も近い敵を自動で攻撃します。敵を一掃したら、光る出口から次のエリアへ進みます。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "使用左下角搖桿或方向鍵移動；角色會自動射擊最近的敵人，清除敵人後從發光出口前往下一區。"
+          }
+        }
+      }
+    },
+    "使用硬體鍵盤的 ↑ ↓ ← → 移動" : {
+      "comment" : "Tooltip text for the keyboard control scheme.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Move with ↑ ↓ ← → on a hardware keyboard"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ハードウェアキーボードの↑ ↓ ← →キーで移動"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "使用硬體鍵盤的 ↑ ↓ ← → 移動"
+          }
+        }
+      }
+    },
+    "來源" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Source"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ソース"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "來源"
+          }
+        }
+      }
+    },
+    "先調整操作與語言" : {
+      "comment" : "A title for a tip that shows the user how to change the app's settings.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Set Up Controls and Language"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "操作方法と言語を設定"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "先調整操作與語言"
+          }
+        }
+      }
+    },
+    "光彈傷害 +25%" : {
+      "comment" : "Description of the upgrade that increases bullet damage by 25%.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Projectile Damage +25 percent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "光弾ダメージ +25%"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "光彈傷害+25%"
+          }
+        }
+      }
+    },
+    "入口" : {
+      "comment" : "Cell key represents a room type in the vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Entrance"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "入口"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "入口"
+          }
+        }
+      }
+    },
+    "入夜" : {
+      "comment" : "Name of a vault room in the \"終時王座\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nightfall"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "宵闇"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "入夜"
+          }
+        }
+      }
+    },
+    "再次進入" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Re-enter"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "再突入"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "再次進入"
+          }
+        }
+      }
+    },
+    "最大生命 +25" : {
+      "comment" : "Description of the upgrade that increases the player's maximum health by 25.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Max Health +25"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "最大HP +25"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "最大生命+25"
+          }
+        }
+      }
+    },
+    "最終關卡 · 終時皇帝" : {
+      "comment" : "Text for the title of the final round in the game.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Final Stage · Endtime Emperor"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "最終ステージ・終時の皇帝"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "最終關卡 · 終時皇帝"
+          }
+        }
+      }
+    },
+    "冰橋" : {
+      "comment" : "Name of a room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ice Bridge"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "氷橋"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "冰橋"
+          }
+        }
+      }
+    },
+    "冷卻 %lld 秒" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Cooldown: %lld second"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Cooldown: %lld seconds"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "Cooldown: %lld seconds"
+                }
+              }
+            }
+          }
+        },
+        "ja" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "クールダウン %lld 秒"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "クールダウン %lld 秒"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "冷卻%lld秒"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "冷卻%lld秒"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "分數" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Score"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "スコア"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "分數"
+          }
+        }
+      }
+    },
+    "勝利" : {
+      "comment" : "A label for a game run that ended with a win.",
+      "isCommentAutoGenerated" : true
+    },
+    "北蕊" : {
+      "comment" : "Name of a room in a vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "North Stamen"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "北の蕊"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "北蕊"
+          }
+        }
+      }
+    },
+    "午夜" : {
+      "comment" : "Name of a vault room in the \"終時王座\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Midnight"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "真夜中"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "午夜"
+          }
+        }
+      }
+    },
+    "南蕊" : {
+      "comment" : "Name of a room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "South Stamen"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "南の蕊"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "南蕊"
+          }
+        }
+      }
+    },
+    "嘗試次數過多，請稍後再試。" : {
+      "comment" : "Error message displayed when the number of login attempts exceeds the system limit.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Too many attempts. Try again later."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "試行回数が多すぎます。あとでやり直してみてください。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "嘗試次數過多，請稍後再試。"
+          }
+        }
+      }
+    },
+    "在最近的敵人腳下生成黑洞，吸引半徑 220 內的普通敵人，持續 4 秒。每秒造成 15 點傷害，結束時再造成 70 點爆炸傷害。Boss 免疫吸引，但移動速度降低 25%。" : {
+      "comment" : "Skill description for Gravity.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Create a black hole beneath the nearest enemy, pulling in standard enemies within a radius of 220 for 4 seconds. Deals 15 damage per second, then 70 explosion damage when it ends. The Boss is immune to the pull, but its movement speed is reduced by 25 percent."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "最も近い敵の足元にブラックホールを生成し、半径220以内の通常敵を4秒間引き寄せます。毎秒15ダメージを与え、終了時にさらに70の爆発ダメージを与えます。ボスは吸引を無効化しますが、移動速度が25%低下します。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "在最近的敵人腳下生成黑洞，吸引半徑220內的普通敵人，持續4秒。每秒造成15點傷害，結束時再造成70點爆炸傷害。Boss免疫吸引，但移動速度降低25%。"
+          }
+        }
+      }
+    },
+    "在腳下展開半徑 150、耐久值 200 的防護罩，持續 5 秒，攔截從外部射入的敵方飛行物。護罩到期或破裂時釋放衝擊波，造成 50 點傷害。" : {
+      "comment" : "Skill description for the prism playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Deploy a barrier beneath you with a radius of 150 and 200 durability for 5 seconds, blocking enemy projectiles fired from outside. When the barrier expires or breaks, it releases a shockwave that deals 50 damage."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "足元に半径150、耐久値200のバリアを5秒間展開し、外部から飛来する敵の投射物を遮断します。バリアの持続時間終了時または破壊時に衝撃波を放ち、50ダメージを与えます。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "在腳下展開半徑150、耐久值200的防護罩，持續5秒，攔截從外部射入的敵方飛行物。護罩到期或破裂時釋放衝擊波，造成50點傷害。"
+          }
+        }
+      }
+    },
+    "坦克・防禦" : {
+      "comment" : "Role description for the prism playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tank · Defense"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "タンク・防御"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "坦克・防禦"
+          }
+        }
+      }
+    },
+    "壓床" : {
+      "comment" : "Name of a room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Press"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "プレス機"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "壓床"
+          }
+        }
+      }
+    },
+    "失敗" : {
+      "comment" : "A label that indicates whether a game was won or lost.",
+      "isCommentAutoGenerated" : true
+    },
+    "奇點崩塌" : {
+      "comment" : "Name of the skill of the Gravity playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Singularity Collapse"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "奇点崩壊"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "奇點崩塌"
+          }
+        }
+      }
+    },
+    "完成一場遊戲後，戰績會自動保存在這裡。" : {
+      "comment" : "A description of the empty state of the history view.",
+      "isCommentAutoGenerated" : true
+    },
+    "密碼（至少 6 個字元）" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Password (at least six characters)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "パスワード（6文字以上）"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "密碼（至少6個字元）"
+          }
+        }
+      }
+    },
+    "密碼強度不足，請至少輸入 6 個字元。" : {
+      "comment" : "Error message when the password is too weak.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Password is too weak. Enter at least six characters."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "パスワードが弱すぎます。6文字以上入力してください。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "密碼強度不足，請至少輸入6個字元。"
+          }
+        }
+      }
+    },
+    "射擊間隔 -15%" : {
+      "comment" : "Description of the upgrade that increases the shooting interval by 15%.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Fire Interval -15 percent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "射撃間隔 -15%"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "射擊間隔-15%"
+          }
+        }
+      }
+    },
+    "尚無戰績" : {
+      "comment" : "A label displayed when the user has no saved runs.",
+      "isCommentAutoGenerated" : true
+    },
+    "左下角圓形搖桿負責移動；連接鍵盤後按空白鍵施放技能。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Use the circular joystick at the lower left to move. With a keyboard connected, press the Space bar to cast your skill."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "左下の円形スティックで移動。キーボード接続時はスペースキーでスキルを発動。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "左下角圓形搖桿負責移動；連接鍵盤後按空白鍵施放技能。"
+          }
+        }
+      }
+    },
+    "已有帳號？返回登入" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Already have an account? Return to Log In"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "アカウントをお持ちですか？ログインに戻る"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "已有帳號？返回登入"
+          }
+        }
+      }
+    },
+    "已淨化 · 前往相鄰區域" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Purified · Proceed to an Adjacent Area"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "浄化済み・隣接エリアへ進む"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "已淨化 · 前往相鄰區域"
+          }
+        }
+      }
+    },
+    "已返回大廳，依序操作即可再次展示所有 TipKit 提示。" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "You’re back in the lobby. Follow the flow to present every TipKit tip again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ロビーに戻りました。順番に操作すると、すべてのTipKitヒントをもう一度表示できます。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "已返回大廳，依序操作即可再次展示所有TipKit提示。"
+          }
+        }
+      }
+    },
+    "已選擇" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Selected"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "選択済み"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "已選擇"
+          }
+        }
+      }
+    },
+    "幽影" : {
+      "comment" : "Name of the Rift that has the \"Shade\" type.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Shade"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "幽影"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "幽影"
+          }
+        }
+      }
+    },
+    "建立特工檔案" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Create Agent Profile"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "エージェントプロフィールを作成"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "建立特工檔案"
+          }
+        }
+      }
+    },
+    "引潮" : {
+      "comment" : "Name of the character in this game.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Gravity"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "グラビティ"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "引潮"
+          }
+        }
+      }
+    },
+    "循環播放遊戲背景音樂" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Loop the game’s background music"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ゲームのBGMをループ再生"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "循環播放遊戲背景音樂"
+          }
+        }
+      }
+    },
+    "戰績紀錄" : {
+      "comment" : "A button that opens the user's battle history.",
+      "isCommentAutoGenerated" : true
+    },
+    "戰鬥時間" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Battle Time"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "戦闘時間"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "戰鬥時間"
+          }
+        }
+      }
+    },
+    "房間小地圖，目前位於 %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Room minimap. Current location: %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ルームミニマップ。現在地：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "房間小地圖，目前位於%@"
+          }
+        }
+      }
+    },
+    "技能外圈的藍色冷卻條轉完後，就能再次施放專屬技能。" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "When the blue cooldown ring around the skill completes, you can use the unique skill again."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "スキルの外周にある青いクールダウンリングが一周すると、固有スキルを再び使用できます。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "技能外圈的藍色冷卻條轉完後，就能再次施放專屬技能。"
+          }
+        }
+      }
+    },
+    "抵達關卡" : {
+      "comment" : "Label for the number of rounds reached in a game run.",
+      "isCommentAutoGenerated" : true
+    },
+    "按下空白鍵施放技能。右下角面板顯示技能名稱與冷卻時間，出現 READY 時即可再次施放。" : {
+      "comment" : "A description of the PulseTip.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Press the Space bar to use the skill. The lower-right panel shows its name and cooldown; use it again when READY appears."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "スペースキーでスキルを発動します。右下のパネルにスキル名とクールダウンが表示され、READYになると再び使用できます。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "按下空白鍵施放技能。右下角面板會顯示技能名稱與冷卻時間，出現READY時即可再次施放。"
+          }
+        }
+      }
+    },
+    "掌握角色專屬技能" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Master Unique Character Skills"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "キャラクター固有スキルを使いこなす"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "掌握角色專屬技能"
+          }
+        }
+      }
+    },
+    "控制與音效設定" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Controls and Sound Settings"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "操作・サウンド設定"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "控制與音效設定"
+          }
+        }
+      }
+    },
+    "擊殺" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enemies Defeated"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "撃破数"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "擊殺"
+          }
+        }
+      }
+    },
+    "操作教學" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tutorial"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "操作チュートリアル"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "操作教學"
+          }
+        }
+      }
+    },
+    "操作教學已重設" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tutorial Reset"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "チュートリアルをリセットしました"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "操作教學已重設"
+          }
+        }
+      }
+    },
+    "操作難度 %lld / 5" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Difficulty %lld / 5"
+          }
+        },
+        "ja" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "難易度 %lld / 5"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "難易度 %lld / 5"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "操作難度%lld/5"
+          }
+        }
+      }
+    },
+    "攻擊" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Attack"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "攻撃"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "攻擊"
+          }
+        }
+      }
+    },
+    "攻擊間隔" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Attack Interval"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "攻撃間隔"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "攻擊間隔"
+          }
+        }
+      }
+    },
+    "放棄本輪" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abandon Round"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ラウンドを放棄"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "放棄本輪"
+          }
+        }
+      }
+    },
+    "敵人與 Boss 將更加危險" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enemies and bosses become more dangerous"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "敵とボスがさらに危険になる"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "敵人與Boss將更加危險"
+          }
+        }
+      }
+    },
+    "斷層巨像" : {
+      "comment" : "Name of the Rift boss that appears after defeating the Titan Rift.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Faultline Colossus"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "断層の巨像"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "斷層巨像"
+          }
+        }
+      }
+    },
+    "施放角色專屬技能" : {
+      "comment" : "A title for a tip that explains how to use a character's unique ability.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Use Your Character’s Unique Skill"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "キャラクター専用スキルを発動"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "施放角色專屬技能"
+          }
+        }
+      }
+    },
+    "星橋" : {
+      "comment" : "Name of the room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Star Bridge"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "星の橋"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "星橋"
+          }
+        }
+      }
+    },
+    "星鏡" : {
+      "comment" : "Name of a room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Star Mirror"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "星の鏡"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "星鏡"
+          }
+        }
+      }
+    },
+    "時鐘外環" : {
+      "comment" : "Name of the vault map for the \"時鐘外環\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Clockwork Outer Ring"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時計仕掛けの外環"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時鐘外環"
+          }
+        }
+      }
+    },
+    "時間加速" : {
+      "comment" : "The name of the upgrade that increases the cooldown of dashing.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Time Acceleration"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時間加速"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時間加速"
+          }
+        }
+      }
+    },
+    "時間回溯" : {
+      "comment" : "Skill name for the character \"Daybreak\".",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Time Rewind"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時間巻き戻し"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時間回溯"
+          }
+        }
+      }
+    },
+    "時間已凍結" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Time Is Frozen"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時間凍結"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時間已凍結"
+          }
+        }
+      }
+    },
+    "時間線崩壞" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Timeline Collapse"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "タイムライン崩壊"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時間線崩壞"
+          }
+        }
+      }
+    },
+    "時間裂縫尚未穩定" : {
+      "comment" : "Default status message displayed during a time rift when no other message is available.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Time Rift Not Yet Stable"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時空の裂け目はまだ安定していない"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時間裂縫尚未穩定"
+          }
+        }
+      }
+    },
+    "晨光" : {
+      "comment" : "Name of a vault room in the \"燐光花園\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Morning Light"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "朝の光"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "晨光"
+          }
+        }
+      }
+    },
+    "普通攻擊" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Basic Attack"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "通常攻撃"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "普通攻擊"
+          }
+        }
+      }
+    },
+    "暫停" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pause"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "一時停止"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "暫停"
+          }
+        }
+      }
+    },
+    "月廊" : {
+      "comment" : "Name of a room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Moon Gallery"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "月の回廊"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "月廊"
+          }
+        }
+      }
+    },
+    "有效傷害" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Damage Dealt"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "有効ダメージ"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "有效傷害"
+          }
+        }
+      }
+    },
+    "未選擇" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Unselected"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "未選択"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "未選擇"
+          }
+        }
+      }
+    },
+    "東臺" : {
+      "comment" : "Name of a vault room in the \"深淵星臺\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "East Platform"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "東の台座"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "東臺"
+          }
+        }
+      }
+    },
+    "東鐘" : {
+      "comment" : "Name of a room in the vault map, based on the key.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "East Clock"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "東の鐘"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "東鐘"
+          }
+        }
+      }
+    },
+    "核心" : {
+      "comment" : "Name of the vault room in the \"核心\" section.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Core"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "コア"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "核心"
+          }
+        }
+      }
+    },
+    "標準模式" : {
+      "comment" : "A label describing the mode of a run.",
+      "isCommentAutoGenerated" : true
+    },
+    "正午" : {
+      "comment" : "Name of a room in the vault map, localized to \"正午\".",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Noon"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "正午"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "正午"
+          }
+        }
+      }
+    },
+    "死亡迴圈" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "DEATH LOOP"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "デスループ"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "死亡迴圈"
+          }
+        }
+      }
+    },
+    "殘影傷害倍率 +0.15" : {
+      "comment" : "Description of the upgrade that increases the damage of the remaining spirits.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Echo Damage Multiplier +0.15"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "残影ダメージ倍率 +0.15"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "殘影傷害倍率+0.15"
+          }
+        }
+      }
+    },
+    "殘響共振" : {
+      "comment" : "Name of an upgrade that increases the damage of echoes.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Echo Resonance"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "残響共鳴"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "殘響共振"
+          }
+        }
+      }
+    },
+    "殲滅 %lld · %llds" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Eliminations %1$lld · %2$llds"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "殲滅 %1$lld・%2$lld秒"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "殲滅%1$lld · %2$lld秒"
+          }
+        }
+      }
+    },
+    "每位角色只有一項專屬技能；掌握冷卻時間與角色定位，是突破迴圈的關鍵。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Each character has one unique skill. Mastering cooldowns and each character’s role is key to breaking the loop."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "各キャラクターの固有スキルは1つだけ。クールダウンと役割を把握することが、ループ突破の鍵です。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "每位角色只有一項專屬技能；掌握冷卻時間與角色定位，是突破迴圈的關鍵。"
+          }
+        }
+      }
+    },
+    "每關有效傷害" : {
+      "comment" : "A heading for the player's damage per round.",
+      "isCommentAutoGenerated" : true
+    },
+    "每關沒有時間限制，擊倒 Boss 並清光所有小怪才能前進。" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "There’s no time limit in each stage. Defeat the Boss and eliminate all lesser enemies to advance."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "各ステージに制限時間はありません。ボスを倒し、すべての雑魚敵を一掃すると先へ進めます。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "每關沒有時間限制，擊倒Boss並清光所有小怪才能前進。"
+          }
+        }
+      }
+    },
+    "每關玩家有效傷害比較" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Player Damage Dealt by Stage"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ステージ別プレイヤー有効ダメージ比較"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "每關玩家有效傷害比較"
+          }
+        }
+      }
+    },
+    "治療・續航" : {
+      "comment" : "Role description for the 'Sprout' playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Healing · Sustain"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "回復・持久戦"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "治療・續航"
+          }
+        }
+      }
+    },
+    "消滅敵人開啟出口 · 剩餘 %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Eliminate enemies to unlock the exit · %lld remaining"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "敵を倒して出口を開ける・残り %lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "消滅敵人開啟出口 · 剩餘%lld"
+          }
+        }
+      }
+    },
+    "消耗 15 點生命值，至少保留 1 點。蓄力 1.2 秒期間無法移動，受到的傷害降低 60%。對半徑 260 內的敵人造成 180 點傷害，直接消滅生命值低於 30% 的普通敵人。Boss 免疫直接消滅效果。" : {
+      "comment" : "Skill description for the \"Final Judgment\" playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Spend 15 health, leaving at least 1. You cannot move during the 1.2-second charge, but damage taken is reduced by 60 percent. Deals 180 damage to enemies within a radius of 260 and instantly eliminates standard enemies below 30 percent health. The Boss is immune to instant elimination."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "HPを15消費します（最低1残る）。1.2秒のチャージ中は移動できず、受けるダメージが60%減少します。半径260以内の敵に180ダメージを与え、HPが30%未満の通常敵を即座に消滅させます。ボスは即死効果を無効化します。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "消耗15點生命值，至少保留1點。蓄力1.2秒期間無法移動，受到的傷害降低60%。對半徑260內的敵人造成180點傷害，直接消滅生命值低於30%的普通敵人。Boss免疫直接消滅效果。"
+          }
+        }
+      }
+    },
+    "深淵之眼" : {
+      "comment" : "Name of the Rift boss that appears after defeating the Titan Rift.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Eye of the Abyss"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "深淵の眼"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "深淵之眼"
+          }
+        }
+      }
+    },
+    "深淵星臺" : {
+      "comment" : "Name of the vault map for the \"Deep Space Observatory\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abyssal Star Platform"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "深淵の星台"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "深淵星臺"
+          }
+        }
+      }
+    },
+    "熔核工廠" : {
+      "comment" : "Name of the vault map for the \"熔核工廠\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Molten Core Factory"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "溶核工場"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "熔核工廠"
+          }
+        }
+      }
+    },
+    "熔爐" : {
+      "comment" : "Name of a room in the \"熔核工廠\" vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Furnace"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "溶鉱炉"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "熔爐"
+          }
+        }
+      }
+    },
+    "燐光花園" : {
+      "comment" : "Name of the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phosphorescent Garden"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "燐光庭園"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "燐光花園"
+          }
+        }
+      }
+    },
+    "燐火蛾后" : {
+      "comment" : "Name of the Rift creature that is a moth with fire-based attacks.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phosphor Moth Queen"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "燐火の蛾后"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "燐火蛾后"
+          }
+        }
+      }
+    },
+    "爆發輸出・清場" : {
+      "comment" : "Role description for the \"null\" playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Burst Damage · Crowd Clearing"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "瞬間火力・殲滅"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "爆發輸出・清場"
+          }
+        }
+      }
+    },
+    "狼穴" : {
+      "comment" : "Name of the room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wolf’s Den"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "狼の巣"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "狼穴"
+          }
+        }
+      }
+    },
+    "王室" : {
+      "comment" : "Cell key represents a room type in the vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Royal Chamber"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "王室"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "王室"
+          }
+        }
+      }
+    },
+    "王座" : {
+      "comment" : "Name of the vault's final chamber.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Throne Room"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "玉座"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "王座"
+          }
+        }
+      }
+    },
+    "環形輸送線" : {
+      "comment" : "Description of the layout of the vault map, describing the layout as a series of connected corridors.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Circular Conveyor Line"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "環状コンベア"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "環形輸送線"
+          }
+        }
+      }
+    },
+    "生命值" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Health"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "HP"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "生命值"
+          }
+        }
+      }
+    },
+    "生命同步率" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Life Sync"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "生命同期率"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "生命同步率"
+          }
+        }
+      }
+    },
+    "生命擴容" : {
+      "comment" : "The display name of the upgrade that increases the player's maximum health.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vitality Expansion"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "生命拡張"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "生命擴容"
+          }
+        }
+      }
+    },
+    "生命綻放" : {
+      "comment" : "Skill name of the \"Sprout\" playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Life Bloom"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "生命開花"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "生命綻放"
+          }
+        }
+      }
+    },
+    "登入" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Log In"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ログイン"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "登入"
+          }
+        }
+      }
+    },
+    "登入後，讓每次戰鬥都屬於你的時間線。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Log in to make every battle part of your timeline."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ログインして、すべての戦いをあなた自身のタイムラインに刻みましょう。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "登入後，讓每次戰鬥都屬於你的時間線。"
+          }
+        }
+      }
+    },
+    "登入時間實驗室" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Log In to the Time Lab"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "時間研究所にログイン"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "登入時間實驗室"
+          }
+        }
+      }
+    },
+    "登出" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Log Out"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ログアウト"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "登出"
+          }
+        }
+      }
+    },
+    "白晝" : {
+      "comment" : "Name of the playable character \"daybreak\" in Chinese.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Daybreak"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "デイブレイク"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "白晝"
+          }
+        }
+      }
+    },
+    "直接點擊角色選擇" : {
+      "comment" : "A title for a tip that shows the user how to select a character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Select a Character Directly"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "キャラクターを直接選択"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "直接點擊角色選擇"
+          }
+        }
+      }
+    },
+    "直線長廊" : {
+      "comment" : "Description of the layout of the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Straight Corridor"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "直線回廊"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "直線長廊"
+          }
+        }
+      }
+    },
+    "相位折返" : {
+      "comment" : "Description of the upgrade that reduces the cooldown of dashing.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Phase Reversal"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "位相折り返し"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "相位折返"
+          }
+        }
+      }
+    },
+    "瞬間回到 3 秒前的位置，補回這段時間損失的生命值，並保留期間獲得的治療。回溯後無敵 0.8 秒，施放地點會同時爆炸，造成 60 點範圍傷害。" : {
+      "comment" : "Skill description for the \"Time Rewind\" playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Instantly return to where you were 3 seconds ago, restoring health lost during that time while retaining any healing received. After rewinding, become invincible for 0.8 seconds, and trigger an explosion at the cast location that deals 60 area damage."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "瞬時に3秒前の位置へ戻り、その間に失ったHPを回復し、受けた回復効果も保持します。巻き戻し後0.8秒間無敵になり、発動地点が同時に爆発して60の範囲ダメージを与えます。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "瞬間回到3秒前的位置，補回這段時間損失的生命值，並保留期間獲得的治療。回溯後無敵0.8秒，施放地點會同時爆炸，造成60點範圍傷害。"
+          }
+        }
+      }
+    },
+    "確認右側的能力與技能說明後，點擊下方按鈕開始本輪遊戲。" : {
+      "comment" : "A description of the next step in the game.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Review the stats and skill description on the right, then tap the button below to begin the run."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "右側の能力値とスキル説明を確認し、下のボタンをタップしてループを開始します。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "確認右側的能力與技能說明後，點擊下方按鈕開始本輪遊戲。"
+          }
+        }
+      }
+    },
+    "確認角色並進入戰鬥" : {
+      "comment" : "A title for a tip that shows the user how to confirm their character and start the game.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Confirm Your Character"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "キャラクターを確定"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "確認角色並進入戰鬥"
+          }
+        }
+      }
+    },
+    "示範模式" : {
+      "comment" : "A label displayed next to the mode of a run.",
+      "isCommentAutoGenerated" : true
+    },
+    "移動、射擊、釋放專屬技能。淨化五道裂隙，擊敗逐關變強的 Boss。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Move, shoot, and unleash unique skills. Purify five rifts and defeat a Boss that grows stronger with each stage."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "移動、射撃、固有スキルを駆使。5つの裂け目を浄化し、ステージごとに強くなるボスを倒せ。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "移動、射擊、釋放專屬技能。淨化五道裂隙，擊敗逐關變強的Boss。"
+          }
+        }
+      }
+    },
+    "移動、射擊與探索" : {
+      "comment" : "A description of the movement, shooting, and exploration mechanics of the game.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Move, Fire, and Explore"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "移動、射撃、探索"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "移動、射擊與探索"
+          }
+        }
+      }
+    },
+    "移動搖桿" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Movement Joystick"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "移動スティック"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "移動搖桿"
+          }
+        }
+      }
+    },
+    "移動速度" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Movement Speed"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "移動速度"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "移動速度"
+          }
+        }
+      }
+    },
+    "稜鏡" : {
+      "comment" : "Name of the prism character in the game.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Prism"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "プリズム"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "稜鏡"
+          }
+        }
+      }
+    },
+    "第 %lld 關" : {
+      "comment" : "A label displaying the number of the round a game has reached. The argument is the round number.",
+      "isCommentAutoGenerated" : true
+    },
+    "第 %lld 關 · 殲滅全部裂隙生物" : {
+      "comment" : "The text for the status bar in the battle scene during the final boss battle.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Stage %lld · Eliminate All Rift Creatures"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ステージ %lld・すべての裂け目生物を殲滅"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "第%lld關 · 殲滅全部裂隙生物"
+          }
+        }
+      }
+    },
+    "第 %lld 關已完全淨化" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Stage %lld Fully Purified"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ステージ %lldを完全浄化"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "第%lld關已完全淨化"
+          }
+        }
+      }
+    },
+    "第 %lld 關已淨化" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Stage %lld Purified"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ステージ %lldを浄化"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "第%lld關已淨化"
+          }
+        }
+      }
+    },
+    "範圍控制・聚怪" : {
+      "comment" : "Role description for the Gravity playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Area Control · Grouping"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "範囲制御・敵集約"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "範圍控制・聚怪"
+          }
+        }
+      }
+    },
+    "終時王座" : {
+      "comment" : "Name of the vault map for the \"終時王座\" stage.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Endtime Throne"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "終時の玉座"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "終時王座"
+          }
+        }
+      }
+    },
+    "終時皇帝" : {
+      "comment" : "Name of the final boss rift.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Endtime Emperor"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "終時の皇帝"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "終時皇帝"
+          }
+        }
+      }
+    },
+    "終焉審判" : {
+      "comment" : "Name of the skill of the character with the same name.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Final Judgment"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "終焉の審判"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "終焉審判"
+          }
+        }
+      }
+    },
+    "結果" : {
+      "comment" : "Label for the result of a game run.",
+      "isCommentAutoGenerated" : true
+    },
+    "絕對領域" : {
+      "comment" : "Name of the skill for the prism playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Absolute Domain"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "絶対領域"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "絕對領域"
+          }
+        }
+      }
+    },
+    "網路連線失敗，請稍後再試。" : {
+      "comment" : "Error message displayed when there is a network error during authentication.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Network connection failed. Try again later."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ネットワーク接続に失敗しました。あとでやり直してみてください。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "網路連線失敗，請稍後再試。"
+          }
+        }
+      }
+    },
+    "繼續戰鬥" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Continue Battle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "戦闘を続ける"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "繼續戰鬥"
+          }
+        }
+      }
+    },
+    "背景音樂" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Background Music"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "BGM"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "背景音樂"
+          }
+        }
+      }
+    },
+    "脈衝半徑 +40" : {
+      "comment" : "Description of the upgrade that increases the radius of the echo's area of effect.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pulse Radius +40"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "パルス半径 +40"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "脈衝半徑+40"
+          }
+        }
+      }
+    },
+    "脈衝擴張" : {
+      "comment" : "The name of the upgrade that increases the radius of the pulse ability.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pulse Expansion"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "パルス拡張"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "脈衝擴張"
+          }
+        }
+      }
+    },
+    "脈衝水母" : {
+      "comment" : "Name of the Rift creature that shoots pulses of water.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Pulse Jellyfish"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "パルスクラゲ"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "脈衝水母"
+          }
+        }
+      }
+    },
+    "花心" : {
+      "comment" : "Name of the room in the \"花園\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Flower Core"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "花芯"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "花心"
+          }
+        }
+      }
+    },
+    "芽" : {
+      "comment" : "Name of the playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sprout"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "スプラウト"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "芽"
+          }
+        }
+      }
+    },
+    "蛹室" : {
+      "comment" : "Key for the \"roomNames\" dictionary for the vault map of the \"蛾后\" boss.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Chrysalis Chamber"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "蛹室"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "蛹室"
+          }
+        }
+      }
+    },
+    "螢幕圓形搖桿" : {
+      "comment" : "Name of the control scheme where the user uses a circular joystick on the screen.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "On-Screen Circular Joystick"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "画面上の円形スティック"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "螢幕圓形搖桿"
+          }
+        }
+      }
+    },
+    "裂隙生物擊潰了這次遠征" : {
+      "comment" : "Message displayed when the player defeats the boss in a battle.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The Rift creature has crushed this expedition"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "裂け目生物により今回の遠征は敗北しました"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "裂隙生物擊潰了這次遠征"
+          }
+        }
+      }
+    },
+    "裂隙蛛" : {
+      "comment" : "Name of the Rift creature.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rift Spider"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "裂け目グモ"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "裂隙蛛"
+          }
+        }
+      }
+    },
+    "裂隙遠征" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rift Expedition"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "裂け目遠征"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "裂隙遠征"
+          }
+        }
+      }
+    },
+    "西臺" : {
+      "comment" : "Name of the room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "West Platform"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西の台座"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西臺"
+          }
+        }
+      }
+    },
+    "西鐘" : {
+      "comment" : "Name of a room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "West Clock"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西の鐘"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "西鐘"
+          }
+        }
+      }
+    },
+    "觀測室" : {
+      "comment" : "Name of a vault room in the \"深淵星臺\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Observatory"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "観測室"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "觀測室"
+          }
+        }
+      }
+    },
+    "訪客模式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Guest Mode"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ゲストモード"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "訪客模式"
+          }
+        }
+      }
+    },
+    "訪客試玩" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Play as Guest"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ゲストプレイ"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "訪客試玩"
+          }
+        }
+      }
+    },
+    "設定" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Settings"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "設定"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "設定"
+          }
+        }
+      }
+    },
+    "設定中可切換搖桿或鍵盤、介面語言、背景音樂，也能重播這套操作教學。" : {
+      "comment" : "A description of the settings available in the game.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "In Settings, choose joystick or keyboard controls, change the interface language and background music, or replay this tutorial."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "“設定”では、ジョイスティックとキーボードの切り替え、表示言語とBGMの変更、およびこのチュートリアルの再表示ができます。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "可在「設定」中切換搖桿或鍵盤、介面語言與背景音樂，也能重播這套操作教學。"
+          }
+        }
+      }
+    },
+    "註冊並登入" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Register and Log In"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "登録してログイン"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "註冊並登入"
+          }
+        }
+      }
+    },
+    "語言" : {
+      "comment" : "A label for the language setting.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Language"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "言語"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "語言"
+          }
+        }
+      }
+    },
+    "請連接硬體鍵盤。方向鍵移動，空白鍵施放專屬技能。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Connect a hardware keyboard. Use the arrow keys to move and press the Space bar to use your unique skill."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ハードウェアキーボードを接続してください。矢印キーで移動し、スペースキーで固有スキルを発動します。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "請連接硬體鍵盤。方向鍵移動，空白鍵施放專屬技能。"
+          }
+        }
+      }
+    },
+    "讓大廳、選角與戰鬥提示重新顯示" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Show the lobby, character selection, and battle tips again"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ロビー、キャラクター選択、バトルのヒントを再表示します"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "讓大廳、選角與戰鬥提示重新顯示"
+          }
+        }
+      }
+    },
+    "輪次" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Round"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ラウンド"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "輪次"
+          }
+        }
+      }
+    },
+    "輸送帶" : {
+      "comment" : "Name of a room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Conveyor Belt"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "コンベア"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "輸送帶"
+          }
+        }
+      }
+    },
+    "返回" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Back"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "戻る"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "返回"
+          }
+        }
+      }
+    },
+    "返回主畫面" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Back to Main Screen"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "メイン画面に戻る"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "返回主畫面"
+          }
+        }
+      }
+    },
+    "返回大廳" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Return to Lobby"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ロビーに戻る"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "返回大廳"
+          }
+        }
+      }
+    },
+    "迴圈突破" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Loop Broken"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ループ突破"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "迴圈突破"
+          }
+        }
+      }
+    },
+    "逆相" : {
+      "comment" : "Name of the character that has no color.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Null"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ヌル"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "逆相"
+          }
+        }
+      }
+    },
+    "這個電子郵件已經註冊。" : {
+      "comment" : "Error message when trying to register with an email that is already registered.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "This email is already registered."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "このメールアドレスはすでに登録されています。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "這個電子郵件已經註冊。"
+          }
+        }
+      }
+    },
+    "這場對局沒有可顯示的回合傷害資料。" : {
+      "comment" : "A message displayed when a run's records are empty.",
+      "isCommentAutoGenerated" : true
+    },
+    "速度" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Speed"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "速度"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "速度"
+          }
+        }
+      }
+    },
+    "過載光彈" : {
+      "comment" : "Name of an upgrade that increases damage output.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Overcharged Projectile"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "オーバーロード光弾"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "過載光彈"
+          }
+        }
+      }
+    },
+    "選擇" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Select"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "選択"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "選擇"
+          }
+        }
+      }
+    },
+    "選擇%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Select %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "%@を選択"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "選擇%@"
+          }
+        }
+      }
+    },
+    "選擇一項強化，準備迎戰下一道裂隙" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Select an upgrade and prepare for the next rift"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "強化を1つ選び、次の裂け目に備えよう"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "選擇一項強化，準備迎戰下一道裂隙"
+          }
+        }
+      }
+    },
+    "選擇介面語言" : {
+      "comment" : "A description of the language setting.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose Interface Language"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "表示言語を選択"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "選擇介面語言"
+          }
+        }
+      }
+    },
+    "選擇你在戰鬥中控制角色移動的方式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Select how to control your character in battle"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "戦闘中のキャラクター移動方法を選択"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "選擇你在戰鬥中控制角色移動的方式"
+          }
+        }
+      }
+    },
+    "還沒有帳號？建立帳號" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Don’t Have an Account? Create One"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "アカウントをお持ちでないですか？アカウントを作成"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "還沒有帳號？建立帳號"
+          }
+        }
+      }
+    },
+    "醫療無人機在施放地點建立半徑 170 的治療區，持續 6 秒。區內玩家每秒恢復 8 點生命值，最多恢復 48 點，攻擊速度同時提高 20%。" : {
+      "comment" : "Tooltip description for the \"Sprout\" playable character.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "A medical drone creates a healing zone with a radius of 170 at the cast location for 6 seconds. Players inside recover 8 health per second, up to 48 health, and gain 20 percent attack speed."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "医療ドローンが発動地点に半径170の回復エリアを6秒間展開します。エリア内のプレイヤーは毎秒8HP、最大48HP回復し、同時に攻撃速度が20%上昇します。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "醫療無人機在施放地點建立半徑170的治療區，持續6秒。區內玩家每秒恢復8點生命值，最多恢復48點，攻擊速度同時提高20%。"
+          }
+        }
+      }
+    },
+    "重播教學" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Replay Tutorial"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "チュートリアルを再表示"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "重播教學"
+          }
+        }
+      }
+    },
+    "鍋爐" : {
+      "comment" : "Name of a room in the \"熔核工廠\" vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Boiler"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ボイラー"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "鍋爐"
+          }
+        }
+      }
+    },
+    "鍵盤方向鍵" : {
+      "comment" : "Name of the control scheme where the user uses the keyboard to move.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Keyboard Arrow Keys"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "キーボードの矢印キー"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "鍵盤方向鍵"
+          }
+        }
+      }
+    },
+    "鐵鉗蟹" : {
+      "comment" : "Name of the crab rift.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ironclaw Crab"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "鉄バサミガニ"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "鐵鉗蟹"
+          }
+        }
+      }
+    },
+    "閃避冷卻 -20%" : {
+      "comment" : "Description of the upgrade that reduces the cooldown of the dodge ability.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dodge Cooldown -20 percent"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "回避クールダウン -20%"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "閃避冷卻-20%"
+          }
+        }
+      }
+    },
+    "開始你的第一輪迴圈" : {
+      "comment" : "A title for the first round of the game.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Start Your First Loop"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "最初のループを開始"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "最初の迴圈を開始"
+          }
+        }
+      }
+    },
+    "開始迴圈" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Start Loop"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ループ開始"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "開始迴圈"
+          }
+        }
+      }
+    },
+    "間隔" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Interval"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "間隔"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "間隔"
+          }
+        }
+      }
+    },
+    "關卡 %lld / 5" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Stage %lld / 5"
+          }
+        },
+        "ja" : {
+          "variations" : {
+            "plural" : {
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "ステージ %lld / 5"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "ステージ %lld / 5"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "關卡%lld/5"
+          }
+        }
+      }
+    },
+    "關閉角色介紹" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Close Character Details"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "キャラクター紹介を閉じる"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "關閉角色介紹"
+          }
+        }
+      }
+    },
+    "雙塔星橋" : {
+      "comment" : "Name of the vault map for the \"Deep Space Observatory\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Twin-Tower Star Bridge"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "双塔の星橋"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雙塔星橋"
+          }
+        }
+      }
+    },
+    "雙翼岔路" : {
+      "comment" : "Name of the vault map layout style with two branching wings.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Twin-Wing Fork"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "双翼の分岐路"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "雙翼岔路"
+          }
+        }
+      }
+    },
+    "離開訪客模式" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Exit Guest Mode"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ゲストモードを終了"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "離開訪客模式"
+          }
+        }
+      }
+    },
+    "電子郵件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Email"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "メールアドレス"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "電子郵件"
+          }
+        }
+      }
+    },
+    "電子郵件或密碼不正確。" : {
+      "comment" : "Error message when the email or password is incorrect.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Incorrect email or password."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "メールアドレスまたはパスワードが正しくありません。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "電子郵件或密碼不正確。"
+          }
+        }
+      }
+    },
+    "電子郵件格式不正確。" : {
+      "comment" : "Error message when the email format is invalid.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Invalid email format."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "メールアドレスの形式が正しくありません。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "電子郵件格式不正確。"
+          }
+        }
+      }
+    },
+    "電翼蝠" : {
+      "comment" : "Name of the bat rift.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Voltwing Bat"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "電翼コウモリ"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "電翼蝠"
+          }
+        }
+      }
+    },
+    "霜牙冰窟" : {
+      "comment" : "Name of the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Frostfang Ice Cavern"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "霜牙の氷窟"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "霜牙冰窟"
+          }
+        }
+      }
+    },
+    "霜牙狼王" : {
+      "comment" : "Name of the Rift boss that has a \"Frost Fang\" weapon.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Frostfang Wolf King"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "霜牙の狼王"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "霜牙狼王"
+          }
+        }
+      }
+    },
+    "霜門" : {
+      "comment" : "Name of a room in the vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Frost Gate"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "霜の門"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "霜門"
+          }
+        }
+      }
+    },
+    "高機動・持續輸出" : {
+      "comment" : "Role description for the playable character \"Daybreak\".",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "High Mobility · Sustained Damage"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "高機動・継続火力"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "高機動・持續輸出"
+          }
+        }
+      }
+    },
+    "黃昏" : {
+      "comment" : "Name of a vault room in the \"終時王座\" vault.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dusk"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "黄昏"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "黃昏"
+          }
+        }
+      }
+    },
+    "黎明" : {
+      "comment" : "Name of a vault room in the \"終時王座\" vault map.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dawn"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "黎明"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "黎明"
+          }
+        }
+      }
+    },
+    "點擊「開始迴圈」選擇角色，依序淨化五個區域並擊敗 Boss。" : {
+      "comment" : "A description of the start of the game, describing the process of playing the game.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tap “Start Loop” to select a character, purify all five areas in order, and defeat each Boss."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "“ループ開始”をタップしてキャラクターを選択し、5つのエリアを順番に浄化してBossを倒します。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "點擊「開始迴圈」選擇角色，依序淨化五個區域並擊敗Boss。"
+          }
+        }
+      }
+    },
+    "點擊切換介面語言" : {
+      "comment" : "A description of the button that changes the interface language.",
+      "extractionState" : "stale",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tap to Change Interface Language"
+          }
+        },
+        "ja" : {
+          "variations" : {
+            "device" : {
+              "applevision" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "タップして表示言語を切り替え"
+                }
+              },
+              "ipad" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "タップして表示言語を切り替え"
+                }
+              },
+              "iphone" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "タップして表示言語を切り替え"
+                }
+              },
+              "mac" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "クリックして表示言語を切り替え"
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "點擊切換介面語言"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.3"
+}
